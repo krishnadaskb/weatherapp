@@ -63,7 +63,7 @@ function App() {
       >
         <Paper
           elevation={3}
-          sx={{ background: 'linear-gradient(to bottom, #74df70ff, #f5f5f5ff)', color: '#FFFFFF', padding: 4, textAlign: 'center', width: 500, borderRadius: 3,
+          sx={{ background: 'linear-gradient(to bottom, #00000000, #f5f5f5ff)', color: '#FFFFFF', padding: 4, textAlign: 'center', width: 500, borderRadius: 3,
           }}
         >
           <form onSubmit={handleSearch}>
